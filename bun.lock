@@ -5,8 +5,8 @@
     "": {
       "name": "moment-cover-monorepo",
       "devDependencies": {
-        "turbo": "^2.11.17",
-      },
+        "turbo": "^2.11.17"
+      }
     },
     "apps/mobile": {
       "name": "@moment-cover/mobile",
@@ -26,12 +26,12 @@
         "react": "19.0.0",
         "react-native": "0.79.2",
         "react-native-safe-area-context": "5.4.0",
-        "react-native-screens": "~4.10.0",
+        "react-native-screens": "~4.10.0"
       },
       "devDependencies": {
         "@types/react": "~19.0.10",
-        "typescript": "^5.7.2",
-      },
+        "typescript": "^5.7.2"
+      }
     },
     "backend": {
       "name": "moment-cover-backend",
