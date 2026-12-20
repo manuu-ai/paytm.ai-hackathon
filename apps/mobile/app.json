@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "Moment Cover",
+    "slug": "moment-cover",
+    "version": "0.1.0",
+    "scheme": "momentcover",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#002e6e"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.paytm.momentcover.demo",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Take a photo of your cracked phone screen to submit a damage claim.",
+        "NSFaceIDUsageDescription": "Confirm insurance cover purchases securely with Face ID."
+      }
+    },
+    "android": {
+      "package": "com.paytm.momentcover.demo",
+      "permissions": [
+        "CAMERA",
+        "USE_BIOMETRIC"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Take a photo of your cracked phone screen to submit a damage claim."
+        }
+      ],
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Confirm insurance cover purchases securely with Face ID."
+        }
+      ]
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+services:
+  db:
+    image: postgres:16
+    environment: { POSTGRES_USER: mc, POSTGRES_PASSWORD: mc, POSTGRES_DB: momentcover }
+    ports: ["127.0.0.1:5439:5432"]
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+volumes: { pgdata: {} }
